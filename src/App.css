@@ -1,0 +1,132 @@
+/* General Styles */
+body {
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background: #f7f9fc;
+  background-image: url("susan-q-yin-2JIvboGLeho-unsplash.jpg");
+  background-attachment: fixed;
+  background-size: 100%;
+  margin: 0;
+  padding: 0;
+  color: #333;
+  color: white;
+}
+
+.App {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 30px 20px;
+  text-align: center;
+}
+
+/* Title */
+.App h1 {
+  font-size: 2.5rem;
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #2c3e50;
+  background-color: burlywood;
+  
+  
+}
+
+/* Search Bar */
+/*.search-bar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.search-bar select,
+.search-bar input,
+.search-bar button {
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  transition: all 0.2s ease;
+}
+
+.search-bar select,
+.search-bar input {
+  width: 200px;
+}
+
+.search-bar input:focus,
+.search-bar select:focus {
+  border-color: #4a90e2;
+  outline: none;
+}
+
+.search-bar button {
+  background: #4a90e2;
+  color: white;
+  border: none;
+  cursor: pointer;
+  padding: 12px 18px;
+  font-weight: 500;
+}
+
+.search-bar button:hover {
+  background: #357abd;
+}*/
+
+/* Book List */
+.book-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  background-color: black;
+  
+}
+
+/* Book Card */
+.book-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.book-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+}
+
+.book-card img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  border-bottom: 1px solid #eee;
+}
+
+.book-info {
+  padding: 15px;
+  text-align: left;
+}
+
+.book-info h3 {
+  font-size: 1.2rem;
+  margin: 0 0 8px;
+  color: #2c3e50;
+}
+
+.book-info p {
+  font-size: 0.9rem;
+  margin: 4px 0;
+  color: #555;
+}
+
+/* Messages */
+.message {
+  font-size: 1.2rem;
+  font-weight: 500;
+  margin-top: 20px;
+  color: #888;
+}
